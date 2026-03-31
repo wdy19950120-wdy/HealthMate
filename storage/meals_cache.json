@@ -1,0 +1,36 @@
+{
+  "2026-3-30": {
+    "dinner": {
+      "meal_name": "咖喱鸡排饭配蔬菜",
+      "nutrition_totals": {
+        "protein_g": 33.0,
+        "fat_g": 18.0,
+        "carbohydrate_g": 92.0,
+        "dietary_fiber_g": 7.0,
+        "vitamin_mg": 48.0
+      }
+    }
+  },
+  "2026-3-31": {
+    "breakfast": {
+      "meal_name": "煎蛋面包牛奶咖啡配西兰花",
+      "nutrition_totals": {
+        "protein_g": 19.0,
+        "fat_g": 13.0,
+        "carbohydrate_g": 27.0,
+        "dietary_fiber_g": 4.0,
+        "vitamin_mg": 160.0
+      }
+    },
+    "lunch": {
+      "meal_name": "三文鱼沙拉",
+      "nutrition_totals": {
+        "protein_g": 17.0,
+        "fat_g": 13.0,
+        "carbohydrate_g": 10.0,
+        "dietary_fiber_g": 3.0,
+        "vitamin_mg": 60.0
+      }
+    }
+  }
+}
